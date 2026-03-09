@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
 
-OUTPUT_FILE='archived_draws.csv'
 SPIDER_NAME="${1}"
-
+OUTPUT_FILE="${SPIDER_NAME}.csv"
 
 pipenv run scrapy crawl "${SPIDER_NAME}" \
 -a scrape_archive=True \

@@ -20,7 +20,7 @@ parsed_args = argument_parser.parse_args()
 dataset = pandas.read_csv(
     parsed_args.csv_filepath,
     index_col="date_of_draw",
-    parse_dates=["date_of_draw"],
+    parse_dates=True,
 )
 dataset.sort_index(
     inplace=True,
